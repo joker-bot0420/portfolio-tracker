@@ -2848,5 +2848,24 @@
       "AAPL": 85162.2059678369,
       "003490.KS": 0.0
     }
+  },
+  {
+    "date": "2026-12-23",
+    "values": {
+      "VOO": NaN,
+      "VXUS": NaN,
+      "BND": NaN,
+      "QQQM": NaN,
+      "SMH": NaN,
+      "SCHD": NaN,
+      "VTI": NaN,
+      "VT": NaN,
+      "NVDA": NaN,
+      "MSFT": NaN,
+      "AMZN": NaN,
+      "GOOGL": NaN,
+      "AAPL": NaN,
+      "003490.KS": 0.0
+    }
   }
 ]
